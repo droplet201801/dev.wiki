@@ -4,7 +4,7 @@
 ##### [首页](/droplet201801/dev.wiki/wiki)
 
 ##### 学习amWiki
-- [amWiki轻文库简介](/droplet201801/dev.wiki/amWiki轻文库简介 "amWiki轻文库简介")
+- [amWiki轻文库简介](/droplet201801/dev.wiki/wiki/amWiki轻文库简介 "amWiki轻文库简介")
 - [amWiki功能导图](/droplet201801/dev.wiki/wiki/amWiki功能导图 "amWiki功能导图")
 - [如何开始一个新amWiki轻文库](/droplet201801/dev.wiki/wiki/如何开始一个新amWiki轻文库 "如何开始一个新amWiki轻文库")
 - [如何编辑amWiki轻文库](/droplet201801/dev.wiki/wiki/如何编辑amWiki轻文库 "如何编辑amWiki轻文库")
